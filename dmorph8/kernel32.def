@@ -1,0 +1,20 @@
+LIBRARY kernel32.dll
+EXPORTS
+  LoadLibraryA@4
+  GetModuleHandleA@4
+  GetProcAddress@8
+  GetModuleFileNameA@12
+  CreateFileA@28
+  WriteFile@20
+  ReadFile@20
+  CloseHandle@4
+  GetSystemDirectoryA@8
+  VirtualProtect@16
+  VirtualAlloc@16
+  FlushInstructionCache@12
+  GetTickCount@0
+  GetCurrentThreadId@0
+  GetCurrentProcessId@0
+  IsBadReadPtr@8
+  CreateThread@24
+  Sleep@4

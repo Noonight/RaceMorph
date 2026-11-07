@@ -1,0 +1,6 @@
+LIBRARY user32.dll
+EXPORTS
+  GetAsyncKeyState@4
+  FindWindowA@8
+  GetForegroundWindow@0
+  GetWindowThreadProcessId@8

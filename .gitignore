@@ -1,0 +1,11 @@
+/backups/
+/dmorph8/backup*/
+/dmorph8/testdeps/
+/dmorph8/*.obj
+/dmorph8/*.lib
+/dmorph8/*.exe
+/dmorph8/*.dll
+/dmorph8/d3d9.*
+/dmorph8/reference/*.txt
+__pycache__/
+*.log

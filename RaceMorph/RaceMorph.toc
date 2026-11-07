@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: RaceMorph
+## Notes: Local race and gender selection with automatic reconnect
+## Author: Local
+## Version: 1.6
+## SavedVariablesPerCharacter: RaceMorphDB
+RaceMorph.lua
